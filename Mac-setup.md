@@ -1,2 +1,4 @@
 **step1 ssh key gen**
-  ssh-keygen -t ed25519 -C "your_email@example.com"
+
+ssh-keygen -t rsa
+cat ~/.ssh/id_rsa.pub
